@@ -30,3 +30,14 @@ curl -sSL https://file.lxg2016.com/assets/docker/xarr-rss/config.sh | sh
 ```
 学Unraid扩展知识可以看看人生观大佬的教程 [www.lxg2016.com](https://www.lxg2016.com/)
 
+
+### 群晖
+#### 1. 下载镜像
+
+  1. 打开Dokcer 
+  2. 打开注册表
+  3. 搜索 xarr-rss
+  4. 双击下载镜像
+![image](https://user-images.githubusercontent.com/20254874/165658265-3d7ada2d-35b2-4674-814f-5141cf572efa.png)
+
+#### 2. 下载镜像完成后创建容器
