@@ -1,6 +1,8 @@
 ## 简介
 XArr-Rss可以简单理解为一个RSS转换器，它可以将各个BT|PT发布站点的RSS内容转换成Sonarr能正确识别的正规剧集信息RSS内容。它在整个自动化流程中扮演索引器的角色，定位与Prowlarr、Jackett类似，主要针对剧集类型影片尤其是动漫着重做了优化，可以和其它索引器互为补充。
 
+## 反馈联系
+QQ群: 996973766
 
 ## 系统预览图
 ![image](https://user-images.githubusercontent.com/20254874/165659548-69056fdf-7472-497f-a9ae-1dcac6b4df6c.png)
