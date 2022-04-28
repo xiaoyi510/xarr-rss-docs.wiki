@@ -18,7 +18,9 @@ docker pull xiaoyi510/xarr-rss
 # 创建容器
 docker run -d --name xarr-rss --add-host=api.themoviedb.org:108.156.91.21 -e TZ=Asia/Shanghai -p 8086:8086 -v <你的本地路径>:/app/conf --restart unless-stopped xiaoyi510/xarr-rss:latest
 ```
-
+**注:**
+**需要映射路径 /app/conf**
+**需要映射端口 8086**
 
 ### Unraid 安装
 在Unraid中此处直接提供两个安装模板节点方式
@@ -28,6 +30,12 @@ curl -sSL https://xarr.52nyg.com/unraid-template/config.sh | sh
 # 人生观模板安装节点
 curl -sSL https://file.lxg2016.com/assets/docker/xarr-rss/config.sh | sh
 ```
+模板安装完成后 进入Docker 添加容器
+![image](https://user-images.githubusercontent.com/20254874/165658938-67dfdc97-4731-4b80-8ab2-a6f4c0a32e31.png)
+配置上帅气的本地端口号
+![image](https://user-images.githubusercontent.com/20254874/165658976-196b02c6-46b0-4fa6-a157-274bdf1b9ae7.png)
+
+
 学Unraid扩展知识可以看看人生观大佬的教程 [www.lxg2016.com](https://www.lxg2016.com/)
 
 
