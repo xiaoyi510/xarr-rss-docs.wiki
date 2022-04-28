@@ -32,7 +32,7 @@ curl -sSL https://file.lxg2016.com/assets/docker/xarr-rss/config.sh | sh
 
 
 ### 群晖
-#### 1. 下载镜像
+**1. 下载镜像**
 
   1. 打开Dokcer 
   2. 打开注册表
@@ -40,4 +40,11 @@ curl -sSL https://file.lxg2016.com/assets/docker/xarr-rss/config.sh | sh
   4. 双击下载镜像
 ![image](https://user-images.githubusercontent.com/20254874/165658265-3d7ada2d-35b2-4674-814f-5141cf572efa.png)
 
-#### 2. 下载镜像完成后创建容器
+**2. 下载镜像完成后创建容器**
+1. 双击映像中的xarr-rss镜像
+![image](https://user-images.githubusercontent.com/20254874/165658512-7d26cbaa-55d5-4d9a-a9ca-8d9515c59017.png)
+2. 点击高级设置-存储空间 添加目录映射 容器内的目录为`/app/conf`
+![image](https://user-images.githubusercontent.com/20254874/165658609-f8a8a7c5-5279-4f8f-958f-182721febd9c.png)
+3. 设置端口 
+  本地端口为你的主机使用的端口
+![image](https://user-images.githubusercontent.com/20254874/165658795-08de6068-3587-4284-9f01-dcdf31db2441.png)
