@@ -1,1 +1,32 @@
-Welcome to the xarr-rss wiki!
+## 简介
+XArr-Rss可以简单理解为一个RSS转换器，它可以将各个BT|PT发布站点的RSS内容转换成Sonarr能正确识别的正规剧集信息RSS内容。它在整个自动化流程中扮演索引器的角色，定位与Prowlarr、Jackett类似，主要针对剧集类型影片尤其是动漫着重做了优化，可以和其它索引器互为补充。
+
+
+## 特点
+1. 全剧集中文本地化 解决Sonarr中全英文的问题
+2. 自定义匹配规则 想要匹配什么剧集完全自定义 => `自由点`
+3. 超快速同步Sonarr,第三方RSS剧集信息,本地化影片数据
+4. 作者超能肝
+
+
+## 安装
+### Docker
+XArr-Rss Dokcer 镜像: [xiaoyi510/xarr-rss](https://hub.docker.com/r/xiaoyi510/xarr-rss)
+```
+# 拉取镜像
+docker pull xiaoyi510/xarr-rss
+# 创建容器
+docker run -d --name xarr-rss --add-host=api.themoviedb.org:108.156.91.21 -e TZ=Asia/Shanghai -p 8086:8086 -v <你的本地路径>:/app/conf --restart unless-stopped xiaoyi510/xarr-rss:latest
+```
+
+
+### Unraid 安装
+在Unraid中此处直接提供两个安装模板节点方式
+```
+# 作者模板安装节点
+curl -sSL https://xarr.52nyg.com/unraid-template/config.sh | sh
+# 人生观模板安装节点
+curl -sSL https://file.lxg2016.com/assets/docker/xarr-rss/config.sh | sh
+```
+学Unraid扩展知识可以看看人生观大佬的教程 [www.lxg2016.com](https://www.lxg2016.com/)
+
