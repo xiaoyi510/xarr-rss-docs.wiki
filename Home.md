@@ -64,3 +64,17 @@ curl -sSL https://file.lxg2016.com/assets/docker/xarr-rss/config.sh | sh
 3. 设置端口 
   本地端口为你的主机使用的端口
 ![image](https://user-images.githubusercontent.com/20254874/165658795-08de6068-3587-4284-9f01-dcdf31db2441.png)
+
+
+
+## 赞助
+
+> 支付宝
+
+![image](https://user-images.githubusercontent.com/20254874/165667909-054d86a5-7a07-4e41-b096-cfcea0dd03a5.png)
+
+> 微信
+
+![image](https://user-images.githubusercontent.com/20254874/165667919-8068eb21-a338-4962-88f9-1a68b8f58f61.png)
+
+
